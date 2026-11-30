@@ -17,7 +17,7 @@
 #include "camera_pins.h"
 
 const char* ssid = "Your Wifi Name"; //Wifi Name SSID
-const char* password = "Your wifi's Passord"; //WIFI Password
+const char* password = "Your Wi-Fi password"; //WIFI Password
 
 void startCameraServer();
 
