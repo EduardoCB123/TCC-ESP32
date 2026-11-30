@@ -14,7 +14,7 @@ The system combines computer vision, embedded programming, and electronic access
 
 When an authorized face is recognized, the system activates a relay module to control a 12 V solenoid lock, allowing the door to be unlocked for a predefined period. If the face is not recognized, access remains denied.
 
-The firmware was developed in C/C++ using the Arduino IDE and is based on the CameraWebServer example, modified to implement the smart door lock functionality.
+The firmware was developed in C/C++ using the Arduino IDE and is based on the CameraWebServer example and this code: https://www.viralsciencecreativity.com/post/esp32-cam-face-detection-door-lock-system, the original camera code can be found in the link, and was modified to implement the smart door lock functionality as needed.
 
 ## Features
 
@@ -181,5 +181,7 @@ Proper electrical protection and safe power supply design are required when asse
 ## License
 
 The original camera server source code includes licensing information from Espressif Systems.
+
+The original camera code is available here: https://www.youtube.com/watch?v=_VOmfJ4x-Fg&t=47s or https://www.viralsciencecreativity.com/post/esp32-cam-face-detection-door-lock-system 
 
 The license for the complete project should be defined by the repository author. Please check the licensing terms of the ESP32 camera components and any third-party code included in this project before redistributing the firmware.
