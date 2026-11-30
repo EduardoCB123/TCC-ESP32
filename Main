@@ -12,7 +12,6 @@
 //#define CAMERA_MODEL_M5STACK_PSRAM
 //#define CAMERA_MODEL_M5STACK_WIDE
 #define CAMERA_MODEL_AI_THINKER
-#define Relay 16
 #define Red 13
 #define Green 12
 #include "camera_pins.h"
