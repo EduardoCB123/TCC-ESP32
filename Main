@@ -12,12 +12,13 @@
 //#define CAMERA_MODEL_M5STACK_PSRAM
 //#define CAMERA_MODEL_M5STACK_WIDE
 #define CAMERA_MODEL_AI_THINKER
+#define Relay 16
 #define Red 13
-#define Green 12
+#define Blue 12
 #include "camera_pins.h"
 
-const char* ssid = "Your Wifi Name"; //Wifi Name SSID
-const char* password = "Your Wi-Fi password"; //WIFI Password
+const char* ssid = "My Wifi"; //Wifi Name SSID
+const char* password = "My Password"; //WIFI Password
 
 void startCameraServer();
 
@@ -29,10 +30,10 @@ int interval = 5000;
 void setup() {
   pinMode(Relay,OUTPUT);
   pinMode(Red,OUTPUT);
-  pinMode(Green,OUTPUT);
+  pinMode(Blue,OUTPUT);
   digitalWrite(Relay,LOW);
   digitalWrite(Red,HIGH);
-  digitalWrite(Green,LOW);
+  digitalWrite(Blue,LOW);
   
   Serial.begin(115200);
   Serial.setDebugOutput(true);
@@ -118,7 +119,7 @@ void loop() {
   {
     activateRelay=true;
     digitalWrite(Relay,HIGH);
-    digitalWrite(Green,HIGH);
+    digitalWrite(Blue,HIGH);
     digitalWrite(Red,LOW);
     prevMillis=millis();
     }
@@ -127,7 +128,7 @@ void loop() {
       activateRelay=false;
       matchFace=false;
       digitalWrite(Relay,LOW);
-      digitalWrite(Green,LOW);
+      digitalWrite(Blue,LOW);
       digitalWrite(Red,HIGH);
       }
 }
